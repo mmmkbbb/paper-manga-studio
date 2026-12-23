@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸上淡彩漫画"
+  short_description: "用细铅笔线、克制的小表情和深浅分明的淡彩画出日系人物插画与连续镜头"
+  default_prompt: "用 $draw-paper-manga 画一位海边站台的花店店员。风吹开了花束上的丝带，她伸手去接。"
